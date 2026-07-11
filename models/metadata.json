@@ -1,0 +1,31 @@
+{
+  "feature_columns": [
+    "duration_seconds",
+    "mouse_moves",
+    "mouse_clicks",
+    "scroll_events",
+    "keyboard_events",
+    "avg_mouse_speed",
+    "max_mouse_speed",
+    "avg_scroll_speed",
+    "scroll_depth",
+    "scroll_direction_changes",
+    "idle_time_seconds",
+    "keystrokes_per_second",
+    "click_rate",
+    "event_rate"
+  ],
+  "primary_model": "isolation_forest",
+  "default_classifier": "xgboost",
+  "test_size": 0.25,
+  "seed": 42,
+  "contamination": 0.4,
+  "anomaly_normalizer": {
+    "raw_min": 0.36011616551006137,
+    "raw_max": 0.730147711858871
+  },
+  "class_balance": {
+    "train_legitimate": 2250,
+    "train_fraud": 1500
+  }
+}

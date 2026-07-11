@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Legacy single-model artefact (superseded by models/)
+fraud_model.pkl
+
+# Keep models/, reports/, and data/ — they are deliverables of the pipeline.
